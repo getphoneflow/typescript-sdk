@@ -1,0 +1,44 @@
+{
+  "name": "phoneflow",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Phoneflow TypeScript SDK",
+  "author": "Phoneflow",
+  "keywords": [
+    "phoneflow",
+    "voice-agent",
+    "voice-ai",
+    "phone-calls",
+    "sdk"
+  ],
+  "homepage": "https://github.com/getphoneflow/typescript-sdk#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getphoneflow/typescript-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getphoneflow/typescript-sdk/issues"
+  },
+  "sideEffects": false,
+  "packageManager": "pnpm@11.9.0",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsdown": "^0.23.1",
+    "typescript": "7.0.2"
+  }
+}
