@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0
+
+- Typed client for the Phoneflow API, generated from the OpenAPI spec.
+
 ## 0.0.2
 
 - Published from GitHub Actions through npm Trusted Publishing, with provenance.
