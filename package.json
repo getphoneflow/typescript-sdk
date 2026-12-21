@@ -39,10 +39,12 @@
     "typecheck": "tsc --noEmit",
     "lint": "biome lint .",
     "format": "biome check --write --linter-enabled=false .",
-    "check": "biome check . --diagnostic-level=error"
+    "check": "biome check . --diagnostic-level=error",
+    "release": "bumpp --all"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
+    "bumpp": "12.3.0",
     "tsdown": "^0.23.1",
     "typescript": "7.0.2"
   }
