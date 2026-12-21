@@ -28,6 +28,6 @@
     }
   },
   "files": {
-    "includes": ["**", "!!**/dist", "!!**/node_modules", "!**/*.gen.ts"]
+    "includes": ["**", "!!**/dist", "!!**/node_modules", "!!src/client"]
   }
 }
